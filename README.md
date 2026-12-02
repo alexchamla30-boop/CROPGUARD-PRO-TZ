@@ -1,4 +1,4 @@
-# 🌱 CropGuard Pro TZ - PRO 200x
+# 🌱cropguard-pro-tz26- PRO 200x
 
 ![Version](https://img.shields.io/badge/Version-PRO%20200x-green)
 ![Mazao](https://img.shields.io/badge/Mazao-150%2B-yellow)
